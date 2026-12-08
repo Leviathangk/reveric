@@ -24,6 +24,7 @@ abstract final class LocaleKeys {
       'history.commit_message.plugin_update';
 
   // ── audio ──
+  static const audioVoiceAuto = 'audio.voice.auto';
   static const audioVoiceMinimaxKindheartedgirl =
       'audio.voice.minimaxKindheartedgirl';
   static const audioVoiceUnnamedPreset = 'audio.voice.unnamedPreset';
@@ -4048,6 +4049,7 @@ abstract final class LocaleKeys {
   static const providerMetasoPricingNote = 'provider.metaso_pricing_note';
   static const providerMetasoListTagline = 'provider.metaso_list_tagline';
   static const providerDescriptionMetaso = 'provider.description_metaso';
+  static const providerDescriptionCompshare = 'provider.description_compshare';
   static const providerBachListTagline = 'provider.bach_list_tagline';
   static const providerSearchHint = 'provider.search_hint';
   static const providerTypeVolcengine = 'provider.type_volcengine';
@@ -4428,6 +4430,8 @@ abstract final class LocaleKeys {
   static const settingsAiApiKey = 'settings.ai_api_key';
   static const settingsBuiltinProviderMetaso =
       'settings.builtin_provider_metaso';
+  static const settingsBuiltinProviderCompshare =
+      'settings.builtin_provider_compshare';
   static const settingsBuiltinProviderPurefox =
       'settings.builtin_provider_purefox';
   static const settingsBuiltinProviderPurefoxMedia =

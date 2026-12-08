@@ -84,6 +84,7 @@
   "provider.bach_list_tagline": "前沿视频生成 · 1080P $0.12/秒",
   "provider.description_bach": "使用 Bach 生成视频或编辑已有视频。",
   "provider.description_metaso": "使用同一个 API Key 接入 MiniMax H3 和 Seedance 视频生成。",
+  "provider.description_compshare": "使用优云智算视频工作台的同一把 API 密钥，接入 MiniMax H3 视频、Qwen 和 MiniMax 生图，以及 IndexTTS 语音合成。",
   "provider.search_hint": "搜索供应商",
   "provider.type_volcengine": "火山引擎",
   "provider.type_doubao_audio": "豆包语音",

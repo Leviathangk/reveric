@@ -84,6 +84,7 @@
   "provider.bach_list_tagline": "Advanced video generation · 1080P $0.12/s",
   "provider.description_bach": "Video generation and AI video editing with Bach.",
   "provider.description_metaso": "MiniMax H3 and Seedance video generation with one API key.",
+  "provider.description_compshare": "Use one CompShare Video Studio API key for MiniMax H3 video, Qwen and MiniMax image generation, and IndexTTS speech.",
   "provider.search_hint": "Search providers",
   "provider.type_volcengine": "Volcengine",
   "provider.type_doubao_audio": "Doubao Audio",
